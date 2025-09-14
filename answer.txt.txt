@@ -1,0 +1,3 @@
+Config email: ○ git config --global user.email “example@gmail.com”
+
+Config email: ○ git config --global user.name “yourname”
